@@ -1,0 +1,12 @@
+# 11 Cheap Apartments for Rent in ZIP 48216 (Detroit area) Under $1,200
+
+> Cheap Apartments for Rent in ZIP 48216 (Detroit area): 11 listings, from $899. Median $1,040/mo. Prices in USD per month. Figures from active listings,…
+
+## Data summary
+
+1. How many cheap apartments for rent in ZIP 48216 (Detroit area) are there? 11 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of cheap apartments for rent in ZIP 48216 (Detroit area)? There are 11 cheap apartments for rent in ZIP 48216 (Detroit area) today. The median rent is $1,040 per month; 8 in 10 are between $899 and $1,200.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/detroit-mi/48216/cheap](https://www.aptologia.com/us/rent/detroit-mi/48216/cheap)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
